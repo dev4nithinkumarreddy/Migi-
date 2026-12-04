@@ -1,0 +1,23 @@
+# Environment variables & secrets
+.env
+
+# Virtual environment
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data, models, screenshots & logs
+data/*.log*
+data/*.db*
+data/test_*
+data/screenshots/
+data/vosk-model-*/
+scratch/
+
+# Build artifacts
+build/
+dist/
+*.spec

@@ -1,0 +1,68 @@
+models:
+  stt: whisper-large-v3-turbo
+  brain: qwen/qwen3.8-27b
+wake_word:
+  engine: vosk
+  phrase: hey migi
+  model: hey_jarvis
+  threshold: 0.5
+  backend: vosk
+  sensitivity: 0.7
+vad:
+  aggressiveness: 2
+  silence_duration: 0.8
+  min_speech_duration: 0.3
+  pre_roll_duration: 0.3
+voice:
+  tts_voice: en-US-AriaNeural
+  tts_fallback: true
+  rate: +0%
+hotkey:
+  push_to_talk: ctrl+alt+m
+paths:
+  allowed_root: C:\Users\chitt\Documents\Migi
+  database: data/migi.db
+  log_file: data/migi.log
+apps:
+  notepad: notepad.exe
+  calculator: calc.exe
+  chrome: chrome.exe
+  vscode: code
+  whatsapp: 'whatsapp:'
+  telegram: 'telegram:'
+  explorer: explorer.exe
+  paint: mspaint.exe
+  outlook: outlook.exe
+  teams: 'msteams:'
+  slack: 'slack:'
+contacts:
+  mom:
+    phone: '+919876543210'
+    telegram: mom_telegram
+  alex:
+    phone: '+14155552671'
+    telegram: alex_dev
+  john:
+    phone: '+14155550199'
+    telegram: john_doe
+messaging:
+  enable_auto_send: false
+memory:
+  max_turns: 10
+  persist: true
+ui:
+  icon_size: 72
+  bubble_max_width: 320
+  bubble_timeout_ms: 8000
+  opacity: 0.95
+offline:
+  mode: auto
+  local_stt: vosk
+  ollama_model: qwen2.5:1.5b
+  ollama_url: http://127.0.0.1:11434
+  enable_fast_intents: true
+files:
+  allowed_folder: C:/Users/chitt/Documents/Migi
+tts:
+  voice: en-US-AriaNeural
+  rate: +11%

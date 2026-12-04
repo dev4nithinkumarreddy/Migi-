@@ -1,0 +1,37 @@
+# ── UI ──
+PySide6>=6.7
+
+# ── Audio ──
+sounddevice>=0.5
+webrtcvad-wheels>=2.0.13
+numpy>=1.26
+pygame-ce>=2.5                # audio playback (community edition)
+
+# ── AI (Groq) ──
+groq>=1.0
+
+# ── TTS ──
+edge-tts>=6.1
+pyttsx3>=2.90                 # offline fallback
+
+# ── Wake word (Phase 3) ──
+openwakeword>=0.6
+onnxruntime>=1.17
+
+# ── Data & Config ──
+python-dotenv>=1.0
+pyyaml>=6.0
+keyring>=25.7.0
+
+# ── Scheduling (Phase 5) ──
+APScheduler>=3.10
+
+# ── System ──
+keyboard>=0.13               # global hotkey (Ctrl+Alt+M)
+pywin32>=306
+
+# ── Optional UI Automation (Phase 6) ──
+pywinauto>=0.6.8
+
+# ── Packaging (Phase 7) ──
+pyinstaller>=6.10

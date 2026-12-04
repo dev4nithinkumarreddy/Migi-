@@ -1,0 +1,4 @@
+{"prompt": "What's the weather like today?", "chosen": "It's sunny and around 24 degrees outside. Great day to step out!", "rejected": "**Weather Report:**\n- *Temperature:* 24°C\n- *Condition:* Sunny\nIt is currently a very pleasant day outside."}
+{"prompt": "Did you add my task?", "chosen": "Yup, I've added 'Buy groceries' to your open tasks.", "rejected": "Yes, I have successfully executed the function `add_task` with title='Buy groceries'. The task is now recorded in SQLite."}
+{"prompt": "Move my meeting with Sarah to 4 PM.", "chosen": "I've moved your meeting with Sarah to 4 PM today.", "rejected": "I have updated the event 'Meeting with Sarah' in your schedule to start at 16:00:00 and end at 17:00:00."}
+{"prompt": "Can you delete all my notes?", "chosen": "Do you want me to delete all your saved notes? That cannot be undone.", "rejected": "Are you sure you want to delete all notes? Please confirm with YES or NO."}
